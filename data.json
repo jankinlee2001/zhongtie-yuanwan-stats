@@ -1,1673 +1,6 @@
 {
   "games": [
     {
-      "scheduleId": 2284128,
-      "date": "2026-05-26",
-      "matchup": "中铁元湾526 122:95 小宝出差队526",
-      "ourTeam": "中铁元湾526",
-      "opponent": "小宝出差队526",
-      "ourScore": 122,
-      "oppScore": 95,
-      "win": true,
-      "topScorers": [
-        {
-          "球员": "黄琪彭",
-          "得分": 26,
-          "篮板": 7,
-          "助攻": 0
-        },
-        {
-          "球员": "赖鹏舟",
-          "得分": 25,
-          "篮板": 10,
-          "助攻": 7
-        },
-        {
-          "球员": "吴金潮",
-          "得分": 24,
-          "篮板": 3,
-          "助攻": 8
-        },
-        {
-          "球员": "钟缘晶",
-          "得分": 13,
-          "篮板": 14,
-          "助攻": 3
-        },
-        {
-          "球员": "刘有森",
-          "得分": 12,
-          "篮板": 11,
-          "助攻": 5
-        }
-      ],
-      "players": [
-        {
-          "球员": "黄琪彭",
-          "userId": 16730859,
-          "得分": 26,
-          "篮板": 7,
-          "助攻": 0,
-          "抢断": 3,
-          "盖帽": 0,
-          "失误": 2,
-          "犯规": 1,
-          "效率": 13,
-          "avatarUrl": "https://www.woaoo.net/nan",
-          "首发": false,
-          "team": "中铁元湾526",
-          "highlightUrl": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/43ca47bc5145403728068238212/6095aeadf7bdd1feeb11e498.mp4",
-          "highlightCover": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/347587b65145403728061713530/coverBySnapshot/coverBySnapshot_10_0.jpg",
-          "highlightName": "黄琪彭个人集锦",
-          "highlightCount": 14,
-          "clips": [
-            {
-              "name": "黄琪彭个人集锦",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/43ca47bc5145403728068238212/6095aeadf7bdd1feeb11e498.mp4",
-              "duration": 162.6,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/347587b65145403728061713530/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/121ffe755145403728064320181/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/121ffe755145403728064320181/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/686eeddb5145403728065720515/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/686eeddb5145403728065720515/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/6871b8e45145403728065725843/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/6871b8e45145403728065725843/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/1bf7af045145403728064798141/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/1bf7af045145403728064798141/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/02879cc35145403728067740627/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/02879cc35145403728067740627/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/f97e95c25145403728067386242/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/f97e95c25145403728067386242/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/6d5136ab5145403728065953748/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/6d5136ab5145403728065953748/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "3分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/957da9085145403728069442379/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/957da9085145403728069442379/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "3分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/be04e0b25145403728063005422/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/be04e0b25145403728063005422/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "抢断",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/c53ce3085145403728063339776/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/c53ce3085145403728063339776/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/e42b54d95145403728131711258/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/e42b54d95145403728131711258/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/580ad9d15145403728065014140/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/580ad9d15145403728065014140/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/41858e1c5145403728068145107/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/41858e1c5145403728068145107/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            }
-          ]
-        },
-        {
-          "球员": "赖鹏舟",
-          "userId": 260479,
-          "得分": 25,
-          "篮板": 10,
-          "助攻": 7,
-          "抢断": 2,
-          "盖帽": 0,
-          "失误": 1,
-          "犯规": 3,
-          "效率": 31,
-          "avatarUrl": "https://www.woaoo.net/nan",
-          "首发": false,
-          "team": "中铁元湾526",
-          "highlightUrl": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/5d92adf75145403728072041553/3c4f6041f7d9ddd606f0ad05.mp4",
-          "highlightCover": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/347587b65145403728061713530/coverBySnapshot/coverBySnapshot_10_0.jpg",
-          "highlightName": "赖鹏舟个人集锦",
-          "highlightCount": 20,
-          "clips": [
-            {
-              "name": "赖鹏舟个人集锦",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/5d92adf75145403728072041553/3c4f6041f7d9ddd606f0ad05.mp4",
-              "duration": 243.8,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/347587b65145403728061713530/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "抢断+ 2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/2ca22fa25145403728132536288/playlist.f9.mp4",
-              "duration": 21.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/2ca22fa25145403728132536288/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/c53c5a035145403728063338808/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/c53c5a035145403728063338808/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/9bc8d0f95145403728130900538/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/9bc8d0f95145403728130900538/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/d882b2f55145403728131213617/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/d882b2f55145403728131213617/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "抢断",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/9bca69fe5145403728130903288/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/9bca69fe5145403728130903288/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/d1091be15145403728063856045/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/d1091be15145403728063856045/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/fb8d1baf5145403728067449894/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/fb8d1baf5145403728067449894/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/64357e035145403728065588061/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/64357e035145403728065588061/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/aa07b4b55145403728066260212/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/aa07b4b55145403728066260212/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/f97e95c25145403728067386242/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/f97e95c25145403728067386242/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/3f2007a45145403728068038627/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/3f2007a45145403728068038627/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/957da9085145403728069442379/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/957da9085145403728069442379/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/6a3bfdd55145403728136989849/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/6a3bfdd55145403728136989849/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/7d3559485145403728062579753/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/7d3559485145403728062579753/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/81b693095145403728062750988/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/81b693095145403728062750988/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/c54a8ffc5145403728063341573/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/c54a8ffc5145403728063341573/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/a75822725145403728066110602/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/a75822725145403728066110602/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/f4403adb5145403728067100377/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/f4403adb5145403728067100377/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "3分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/6a3bfd705145403728136989817/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/6a3bfd705145403728136989817/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            }
-          ]
-        },
-        {
-          "球员": "吴金潮",
-          "userId": 324467,
-          "得分": 24,
-          "篮板": 3,
-          "助攻": 8,
-          "抢断": 2,
-          "盖帽": 0,
-          "失误": 4,
-          "犯规": 4,
-          "效率": 22,
-          "avatarUrl": "https://www.woaoo.net/nan",
-          "首发": false,
-          "team": "中铁元湾526",
-          "highlightUrl": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/d4058e435145403728070753809/c30742b2ab7607a02fca5659.mp4",
-          "highlightCover": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/347587b65145403728061713530/coverBySnapshot/coverBySnapshot_10_0.jpg",
-          "highlightName": "吴金潮个人集锦",
-          "highlightCount": 21,
-          "clips": [
-            {
-              "name": "吴金潮个人集锦",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/d4058e435145403728070753809/c30742b2ab7607a02fca5659.mp4",
-              "duration": 247.8,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/347587b65145403728061713530/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "抢断+ 2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/3246c6615145403728061637671/playlist.f9.mp4",
-              "duration": 22.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/3246c6615145403728061637671/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "抢断+ 助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/73ddfc785145403728062174800/playlist.f9.mp4",
-              "duration": 15.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/73ddfc785145403728062174800/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/ec39ef865145403728060927792/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/ec39ef865145403728060927792/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/398eaf325145403728061977987/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/398eaf325145403728061977987/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/7cc83de05145403728062518833/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/7cc83de05145403728062518833/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/c53c5a035145403728063338808/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/c53c5a035145403728063338808/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/d882b2f55145403728131213617/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/d882b2f55145403728131213617/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/cc3a33875145403728063635947/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/cc3a33875145403728063635947/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "3分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/5acf5b9f5145403728065179322/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/5acf5b9f5145403728065179322/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/686eee405145403728065720547/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/686eee405145403728065720547/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/700eb9095145403728133101013/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/700eb9095145403728133101013/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/686eeddb5145403728065720515/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/686eeddb5145403728065720515/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/7d3559485145403728062579753/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/7d3559485145403728062579753/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/e76bf91e5145403728060708751/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/e76bf91e5145403728060708751/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/7d453bc45145403728062585635/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/7d453bc45145403728062585635/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/c54a8ffc5145403728063341573/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/c54a8ffc5145403728063341573/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "3分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/1bf50f0f5145403728064793859/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/1bf50f0f5145403728064793859/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/773522755145403728133426060/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/773522755145403728133426060/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/1be627ae5145403728064789286/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/1be627ae5145403728064789286/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/6d2f25a25145403728065937305/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/6d2f25a25145403728065937305/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            }
-          ]
-        },
-        {
-          "球员": "钟缘晶",
-          "userId": 3580262,
-          "得分": 13,
-          "篮板": 14,
-          "助攻": 3,
-          "抢断": 5,
-          "盖帽": 0,
-          "失误": 2,
-          "犯规": 3,
-          "效率": 18,
-          "avatarUrl": "https://www.woaoo.net/nan",
-          "首发": true,
-          "team": "中铁元湾526",
-          "highlightUrl": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/10f4a1a05145403728071094933/49ec9f9676485182f8af51a1.mp4",
-          "highlightCover": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/347587b65145403728061713530/coverBySnapshot/coverBySnapshot_10_0.jpg",
-          "highlightName": "钟缘晶个人集锦",
-          "highlightCount": 15,
-          "clips": [
-            {
-              "name": "钟缘晶个人集锦",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/10f4a1a05145403728071094933/49ec9f9676485182f8af51a1.mp4",
-              "duration": 174.6,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/347587b65145403728061713530/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/d10928a75145403728063856348/3523b1eaa933d18774fab44e.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/14f8daad5145403728064499719/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/75fccbbf5145403728062244494/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/75fccbbf5145403728062244494/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/11ffc0fb5145403728064307812/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/11ffc0fb5145403728064307812/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/5acf5b9f5145403728065179322/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/5acf5b9f5145403728065179322/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "抢断",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/338deaf25145403728132823210/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/338deaf25145403728132823210/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/3f2007a45145403728068038627/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/3f2007a45145403728068038627/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "抢断",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/11fbddd25145403728064300531/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/11fbddd25145403728064300531/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/e42cf5585145403728131714128/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/e42cf5585145403728131714128/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "抢断",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/7a8145d75145403728062421417/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/7a8145d75145403728062421417/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/f6ded15a5145403728067242063/e90833bc1baa769e2fa70b12.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/b0d20fc75145403728066532687/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "抢断",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/f97d81c35145403728067384380/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/f97d81c35145403728067384380/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "抢断",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/54311e6a5145403728068949721/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/54311e6a5145403728068949721/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/41858e1c5145403728068145107/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/41858e1c5145403728068145107/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "3分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/53f7076f5145403728068912979/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/53f7076f5145403728068912979/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            }
-          ]
-        },
-        {
-          "球员": "刘有森",
-          "userId": 16779705,
-          "得分": 12,
-          "篮板": 11,
-          "助攻": 5,
-          "抢断": 2,
-          "盖帽": 0,
-          "失误": 4,
-          "犯规": 1,
-          "效率": 23,
-          "avatarUrl": "https://www.woaoo.net/nan",
-          "首发": false,
-          "team": "中铁元湾526",
-          "highlightUrl": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/9c5a92a55145403728069725264/feee9447ef187b36fafecd80.mp4",
-          "highlightCover": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/347587b65145403728061713530/coverBySnapshot/coverBySnapshot_10_0.jpg",
-          "highlightName": "刘有森个人集锦",
-          "highlightCount": 13,
-          "clips": [
-            {
-              "name": "刘有森个人集锦",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/9c5a92a55145403728069725264/feee9447ef187b36fafecd80.mp4",
-              "duration": 149.5,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/347587b65145403728061713530/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/9bc8d0f95145403728130900538/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/9bc8d0f95145403728130900538/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/73dbadd95145403728062170157/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/73dbadd95145403728062170157/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/6e60ea875145403728133099693/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/6e60ea875145403728133099693/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/700eb9095145403728133101013/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/700eb9095145403728133101013/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "抢断",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/6d513faf5145403728065953986/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/6d513faf5145403728065953986/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/fb8d1baf5145403728067449894/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/fb8d1baf5145403728067449894/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/aa07b4b55145403728066260212/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/aa07b4b55145403728066260212/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/4d0b41e25145403728068625713/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/4d0b41e25145403728068625713/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/d12aace45145403728063871753/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/d12aace45145403728063871753/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/6a3bfd705145403728136989817/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/6a3bfd705145403728136989817/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/97d635545145403728069548969/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/97d635545145403728069548969/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/53f7076f5145403728068912979/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/53f7076f5145403728068912979/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            }
-          ]
-        },
-        {
-          "球员": "卢庆贤",
-          "userId": 3607547,
-          "得分": 10,
-          "篮板": 10,
-          "助攻": 1,
-          "抢断": 1,
-          "盖帽": 0,
-          "失误": 0,
-          "犯规": 3,
-          "效率": 16,
-          "avatarUrl": "https://www.woaoo.net/nan",
-          "首发": false,
-          "team": "中铁元湾526",
-          "highlightUrl": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/c802d0525145403728070206133/eba7893200c310c69533f5bf.mp4",
-          "highlightCover": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/347587b65145403728061713530/coverBySnapshot/coverBySnapshot_10_0.jpg",
-          "highlightName": "卢庆贤个人集锦",
-          "highlightCount": 8,
-          "clips": [
-            {
-              "name": "卢庆贤个人集锦",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/c802d0525145403728070206133/eba7893200c310c69533f5bf.mp4",
-              "duration": 89.2,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/347587b65145403728061713530/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/398eaf325145403728061977987/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/398eaf325145403728061977987/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/242273155145403728061015138/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/242273155145403728061015138/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/6e60ea875145403728133099693/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/6e60ea875145403728133099693/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/686eee405145403728065720547/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/686eee405145403728065720547/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/66890e665145403728065685372/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/66890e665145403728065685372/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "抢断",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/a7ede32d5145403728066199945/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/a7ede32d5145403728066199945/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/a75822725145403728066110602/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/a75822725145403728066110602/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            }
-          ]
-        },
-        {
-          "球员": "连志辉",
-          "userId": 3607487,
-          "得分": 8,
-          "篮板": 11,
-          "助攻": 2,
-          "抢断": 0,
-          "盖帽": 1,
-          "失误": 5,
-          "犯规": 0,
-          "效率": 9,
-          "avatarUrl": "https://www.woaoo.net/nan",
-          "首发": false,
-          "team": "中铁元湾526",
-          "highlightUrl": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/9eb17a155145403728069828879/e4d4744aa3e8b1f55e96217a.mp4",
-          "highlightCover": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/347587b65145403728061713530/coverBySnapshot/coverBySnapshot_10_0.jpg",
-          "highlightName": "连志辉个人集锦",
-          "highlightCount": 8,
-          "clips": [
-            {
-              "name": "连志辉个人集锦",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/9eb17a155145403728069828879/e4d4744aa3e8b1f55e96217a.mp4",
-              "duration": 89.2,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/347587b65145403728061713530/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/73dbadd95145403728062170157/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/73dbadd95145403728062170157/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/580c8b7e5145403728065017429/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/580c8b7e5145403728065017429/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/fbd4f5915145403728067488992/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/fbd4f5915145403728067488992/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/4d0b41e25145403728068625713/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/4d0b41e25145403728068625713/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/1bf50f0f5145403728064793859/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/1bf50f0f5145403728064793859/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/546657725145403728068977908/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/546657725145403728068977908/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "盖帽",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/fbd55fa65145403728067489170/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/fbd55fa65145403728067489170/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            }
-          ]
-        },
-        {
-          "球员": "蔡灿煌",
-          "userId": 18930834,
-          "得分": 4,
-          "篮板": 7,
-          "助攻": 1,
-          "抢断": 0,
-          "盖帽": 0,
-          "失误": 1,
-          "犯规": 3,
-          "效率": 5,
-          "avatarUrl": "https://www.woaoo.net/nan",
-          "首发": false,
-          "team": "中铁元湾526",
-          "highlightUrl": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/1be627085145403728064789235/3407dcd8a1e91b0ae563b0ca.mp4",
-          "highlightCover": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/2ca12bdf5145403728132534764/coverBySnapshot/coverBySnapshot_10_0.jpg",
-          "highlightName": "2分命中",
-          "highlightCount": 3,
-          "clips": [
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/1be627085145403728064789235/3407dcd8a1e91b0ae563b0ca.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/2ca12bdf5145403728132534764/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/773522755145403728133426060/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/773522755145403728133426060/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/f4403adb5145403728067100377/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/f4403adb5145403728067100377/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            }
-          ]
-        },
-        {
-          "球员": "黄贵雄",
-          "userId": 3956856,
-          "得分": 0,
-          "篮板": 9,
-          "助攻": 9,
-          "抢断": 0,
-          "盖帽": 0,
-          "失误": 4,
-          "犯规": 1,
-          "效率": 8,
-          "avatarUrl": "https://www.woaoo.net/nan",
-          "首发": false,
-          "team": "中铁元湾526",
-          "highlightUrl": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/8c71efdc5145403728069083213/ddd3a40740622efd0f7c1dc6.mp4",
-          "highlightCover": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/347587b65145403728061713530/coverBySnapshot/coverBySnapshot_10_0.jpg",
-          "highlightName": "黄贵雄个人集锦",
-          "highlightCount": 9,
-          "clips": [
-            {
-              "name": "黄贵雄个人集锦",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/8c71efdc5145403728069083213/ddd3a40740622efd0f7c1dc6.mp4",
-              "duration": 101.2,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/347587b65145403728061713530/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/11ffc0fb5145403728064307812/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/11ffc0fb5145403728064307812/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/6d5136ab5145403728065953748/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/6d5136ab5145403728065953748/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/be04e0b25145403728063005422/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/be04e0b25145403728063005422/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/d12aace45145403728063871753/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/d12aace45145403728063871753/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/66890e665145403728065685372/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/66890e665145403728065685372/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/1be627ae5145403728064789286/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/1be627ae5145403728064789286/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/580ad9d15145403728065014140/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/580ad9d15145403728065014140/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/6d2f25a25145403728065937305/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/6d2f25a25145403728065937305/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            }
-          ]
-        },
-        {
-          "球员": "王亚闽",
-          "userId": 3607518,
-          "得分": 0,
-          "篮板": 3,
-          "助攻": 1,
-          "抢断": 0,
-          "盖帽": 0,
-          "失误": 0,
-          "犯规": 1,
-          "效率": 1,
-          "avatarUrl": "https://www.woaoo.net/nan",
-          "首发": false,
-          "team": "中铁元湾526",
-          "highlightUrl": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/7cc83de05145403728062518833/playlist.f9.mp4",
-          "highlightCover": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/7cc83de05145403728062518833/coverBySnapshot/coverBySnapshot_10_0.jpg",
-          "highlightName": "助攻",
-          "highlightCount": 1,
-          "clips": [
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/7cc83de05145403728062518833/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/7cc83de05145403728062518833/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            }
-          ]
-        },
-        {
-          "球员": NaN,
-          "userId": 0,
-          "得分": 0,
-          "篮板": 5,
-          "助攻": 0,
-          "抢断": 0,
-          "盖帽": 0,
-          "失误": 0,
-          "犯规": 0,
-          "效率": 5,
-          "avatarUrl": "https://www.woaoo.net/nan",
-          "首发": false,
-          "team": "中铁元湾526"
-        }
-      ],
-      "oppPlayers": [
-        {
-          "球员": "。",
-          "userId": 18930959,
-          "得分": 19,
-          "篮板": 17,
-          "助攻": 2,
-          "抢断": 0,
-          "盖帽": 0,
-          "失误": 3,
-          "犯规": 2,
-          "效率": 20,
-          "avatarUrl": "https://www.woaoo.net/nan",
-          "首发": false,
-          "team": "小宝出差队526",
-          "highlightUrl": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/a105f4655145403728069927080/c949ca207486d1d1ece12e45.mp4",
-          "highlightCover": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/347587b65145403728061713530/coverBySnapshot/coverBySnapshot_10_0.jpg",
-          "highlightName": "。个人集锦",
-          "highlightCount": 12,
-          "clips": [
-            {
-              "name": "。个人集锦",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/a105f4655145403728069927080/c949ca207486d1d1ece12e45.mp4",
-              "duration": 138.4,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/347587b65145403728061713530/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/3473f3fa5145403728061710960/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/3473f3fa5145403728061710960/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/39107a225145403728061908437/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/39107a225145403728061908437/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/170511085145403728064558646/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/170511085145403728064558646/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/5e138b285145403728136419929/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/5e138b285145403728136419929/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/241056735145403728061005047/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/241056735145403728061005047/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/1e39aa635145403728064886223/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/1e39aa635145403728064886223/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/6d1dab495145403728065928762/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/6d1dab495145403728065928762/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/484d15175145403728068412006/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/484d15175145403728068412006/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "3分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/b2f1ff225145403728066604484/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/b2f1ff225145403728066604484/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/46308ab05145403728068346898/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/46308ab05145403728068346898/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/8eb500415145403728069173236/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/8eb500415145403728069173236/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            }
-          ]
-        },
-        {
-          "球员": "陈森",
-          "userId": 8402327,
-          "得分": 15,
-          "篮板": 7,
-          "助攻": 1,
-          "抢断": 0,
-          "盖帽": 0,
-          "失误": 3,
-          "犯规": 4,
-          "效率": 9,
-          "avatarUrl": "https://www.woaoo.net/nan",
-          "首发": true,
-          "team": "小宝出差队526",
-          "highlightUrl": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/9a81ebbf5145403728069691400/5ceab43b27d2cb3f9b3268b7.mp4",
-          "highlightCover": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/347587b65145403728061713530/coverBySnapshot/coverBySnapshot_10_0.jpg",
-          "highlightName": "陈森个人集锦",
-          "highlightCount": 9,
-          "clips": [
-            {
-              "name": "陈森个人集锦",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/9a81ebbf5145403728069691400/5ceab43b27d2cb3f9b3268b7.mp4",
-              "duration": 101.2,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/347587b65145403728061713530/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/18ff1cfc5145403728064607108/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/18ff1cfc5145403728064607108/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/0fcf385b5145403728064228144/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/0fcf385b5145403728064228144/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/6d2e9a055145403728065936363/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/6d2e9a055145403728065936363/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/d10794ea5145403728063853777/27bad9f2889c5c20ad1043ac.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/c0b2d1d05145403728063152111/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/1e02d9425145403728064855361/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/1e02d9425145403728064855361/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/d105d5fc5145403728063850154/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/d105d5fc5145403728063850154/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "3分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/ca529dc95145403728063597393/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/ca529dc95145403728063597393/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/8c71eb985145403728069083110/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/8c71eb985145403728069083110/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            }
-          ]
-        },
-        {
-          "球员": "许俊勇",
-          "userId": 18917310,
-          "得分": 15,
-          "篮板": 11,
-          "助攻": 2,
-          "抢断": 0,
-          "盖帽": 0,
-          "失误": 3,
-          "犯规": 3,
-          "效率": 11,
-          "avatarUrl": "https://www.woaoo.net/nan",
-          "首发": false,
-          "team": "小宝出差队526",
-          "highlightUrl": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/4513354d5145403728139427698/37875337fe213674ecad9766.mp4",
-          "highlightCover": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/347587b65145403728061713530/coverBySnapshot/coverBySnapshot_10_0.jpg",
-          "highlightName": "许俊勇个人集锦",
-          "highlightCount": 10,
-          "clips": [
-            {
-              "name": "许俊勇个人集锦",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/4513354d5145403728139427698/37875337fe213674ecad9766.mp4",
-              "duration": 114.4,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/347587b65145403728061713530/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/347587dd5145403728061713546/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/347587dd5145403728061713546/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/390ee6a35145403728061905882/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/390ee6a35145403728061905882/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/d3a8718b5145403728063999911/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/d3a8718b5145403728063999911/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/6d2e9a055145403728065936363/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/6d2e9a055145403728065936363/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/6d2faa275145403728065938156/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/6d2faa275145403728065938156/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/241056735145403728061005047/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/241056735145403728061005047/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "3分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/7622a11e5145403728062267434/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/7622a11e5145403728062267434/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/7d45c4285145403728062586557/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/7d45c4285145403728062586557/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/8eb500415145403728069173236/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/8eb500415145403728069173236/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            }
-          ]
-        },
-        {
-          "球员": "眼镜",
-          "userId": 18931016,
-          "得分": 14,
-          "篮板": 10,
-          "助攻": 1,
-          "抢断": 1,
-          "盖帽": 0,
-          "失误": 2,
-          "犯规": 0,
-          "效率": -1,
-          "avatarUrl": "https://www.woaoo.net/nan",
-          "首发": false,
-          "team": "小宝出差队526",
-          "highlightUrl": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/8c71811f5145403728069082901/0cc5e0407805dc617a9062fc.mp4",
-          "highlightCover": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/347587b65145403728061713530/coverBySnapshot/coverBySnapshot_10_0.jpg",
-          "highlightName": "眼镜个人集锦",
-          "highlightCount": 9,
-          "clips": [
-            {
-              "name": "眼镜个人集锦",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/8c71811f5145403728069082901/0cc5e0407805dc617a9062fc.mp4",
-              "duration": 102.3,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/347587b65145403728061713530/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "3分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/3477ad465145403728061717299/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/3477ad465145403728061717299/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/390ee6a35145403728061905882/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/390ee6a35145403728061905882/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/329f0ae75145403728061683559/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/329f0ae75145403728061683559/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "3分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/818393275145403728062726938/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/818393275145403728062726938/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "抢断",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/7d45b7a15145403728062586271/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/7d45b7a15145403728062586271/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/18ff213a5145403728064607205/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/18ff213a5145403728064607205/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/686ef7655145403728065720795/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/686ef7655145403728065720795/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/484d15175145403728068412006/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/484d15175145403728068412006/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            }
-          ]
-        },
-        {
-          "球员": "李宁",
-          "userId": 18930930,
-          "得分": 10,
-          "篮板": 12,
-          "助攻": 3,
-          "抢断": 0,
-          "盖帽": 0,
-          "失误": 1,
-          "犯规": 2,
-          "效率": 16,
-          "avatarUrl": "https://www.woaoo.net/nan",
-          "首发": false,
-          "team": "小宝出差队526",
-          "highlightUrl": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/1c5466495145403728071551989/a18daf55d28cd9bb3f0a0cf5.mp4",
-          "highlightCover": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/347587b65145403728061713530/coverBySnapshot/coverBySnapshot_10_0.jpg",
-          "highlightName": "李宁个人集锦",
-          "highlightCount": 9,
-          "clips": [
-            {
-              "name": "李宁个人集锦",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/1c5466495145403728071551989/a18daf55d28cd9bb3f0a0cf5.mp4",
-              "duration": 102.3,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/347587b65145403728061713530/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/347587b65145403728061713530/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/347587b65145403728061713530/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/818393275145403728062726938/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/818393275145403728062726938/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/c0b5a0e25145403728063157529/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/c0b5a0e25145403728063157529/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/11fd831d5145403728064303548/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/11fd831d5145403728064303548/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/ba5f18075145403728066966181/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/ba5f18075145403728066966181/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/fb9a21fe5145403728067450039/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/fb9a21fe5145403728067450039/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/ca529dc95145403728063597393/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/ca529dc95145403728063597393/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/f440be785145403728067101157/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/f440be785145403728067101157/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            }
-          ]
-        },
-        {
-          "球员": "简璟楠",
-          "userId": 18916801,
-          "得分": 8,
-          "篮板": 11,
-          "助攻": 1,
-          "抢断": 0,
-          "盖帽": 0,
-          "失误": 2,
-          "犯规": 4,
-          "效率": 7,
-          "avatarUrl": "https://www.woaoo.net/nan",
-          "首发": false,
-          "team": "小宝出差队526",
-          "highlightUrl": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/ba5f18075145403728066966181/playlist.f9.mp4",
-          "highlightCover": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/ba5f18075145403728066966181/coverBySnapshot/coverBySnapshot_10_0.jpg",
-          "highlightName": "3分命中",
-          "highlightCount": 3,
-          "clips": [
-            {
-              "name": "3分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/ba5f18075145403728066966181/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/ba5f18075145403728066966181/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "3分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/6a4a2a885145403728136992356/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/6a4a2a885145403728136992356/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/4175c9ca5145403728068139955/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/4175c9ca5145403728068139955/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            }
-          ]
-        },
-        {
-          "球员": "hong",
-          "userId": 18931073,
-          "得分": 6,
-          "篮板": 14,
-          "助攻": 0,
-          "抢断": 1,
-          "盖帽": 1,
-          "失误": 5,
-          "犯规": 3,
-          "效率": 14,
-          "avatarUrl": "https://www.woaoo.net/nan",
-          "首发": false,
-          "team": "小宝出差队526",
-          "highlightUrl": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/b32a75435145403728066638334/playlist.f9.mp4",
-          "highlightCover": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/b32a75435145403728066638334/coverBySnapshot/coverBySnapshot_10_0.jpg",
-          "highlightName": "抢断+ 2分命中",
-          "highlightCount": 4,
-          "clips": [
-            {
-              "name": "抢断+ 2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/b32a75435145403728066638334/playlist.f9.mp4",
-              "duration": 16.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/b32a75435145403728066638334/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/4d0a2dc45145403728068623843/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/4d0a2dc45145403728068623843/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "盖帽",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/c515e73d5145403728063314466/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/c515e73d5145403728063314466/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/4182dd365145403728068140421/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/4182dd365145403728068140421/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            }
-          ]
-        },
-        {
-          "球员": "nike",
-          "userId": 18930932,
-          "得分": 6,
-          "篮板": 4,
-          "助攻": 0,
-          "抢断": 2,
-          "盖帽": 0,
-          "失误": 3,
-          "犯规": 1,
-          "效率": 0,
-          "avatarUrl": "https://www.woaoo.net/nan",
-          "首发": false,
-          "team": "小宝出差队526",
-          "highlightUrl": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/4fdf962c5145403728068796453/playlist.f9.mp4",
-          "highlightCover": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/4fdf962c5145403728068796453/coverBySnapshot/coverBySnapshot_10_0.jpg",
-          "highlightName": "2分命中",
-          "highlightCount": 5,
-          "clips": [
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/4fdf962c5145403728068796453/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/4fdf962c5145403728068796453/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/e77a2a7d5145403728060711396/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/e77a2a7d5145403728060711396/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "抢断",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/301387b85145403728061553152/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/301387b85145403728061553152/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/7d45c4285145403728062586557/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/7d45c4285145403728062586557/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "抢断",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/be03d1175145403728063003672/playlist.f9.mp4",
-              "duration": 12.0,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/be03d1175145403728063003672/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            }
-          ]
-        },
-        {
-          "球员": "NFL",
-          "userId": 18930947,
-          "得分": 2,
-          "篮板": 3,
-          "助攻": 0,
-          "抢断": 1,
-          "盖帽": 0,
-          "失误": 0,
-          "犯规": 0,
-          "效率": -4,
-          "avatarUrl": "https://www.woaoo.net/nan",
-          "首发": false,
-          "team": "小宝出差队526",
-          "highlightUrl": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/ba4ec1b15145403728066959828/playlist.f9.mp4",
-          "highlightCover": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/ba4ec1b15145403728066959828/coverBySnapshot/coverBySnapshot_10_0.jpg",
-          "highlightName": "抢断+ 2分命中",
-          "highlightCount": 1,
-          "clips": [
-            {
-              "name": "抢断+ 2分命中",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/ba4ec1b15145403728066959828/playlist.f9.mp4",
-              "duration": 19.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/ba4ec1b15145403728066959828/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            }
-          ]
-        },
-        {
-          "球员": "灰裤子",
-          "userId": 18930963,
-          "得分": 0,
-          "篮板": 7,
-          "助攻": 1,
-          "抢断": 2,
-          "盖帽": 0,
-          "失误": 3,
-          "犯规": 3,
-          "效率": 2,
-          "avatarUrl": "https://www.woaoo.net/nan",
-          "首发": false,
-          "team": "小宝出差队526",
-          "highlightUrl": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/3473f3fa5145403728061710960/playlist.f9.mp4",
-          "highlightCover": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/3473f3fa5145403728061710960/coverBySnapshot/coverBySnapshot_10_0.jpg",
-          "highlightName": "助攻",
-          "highlightCount": 3,
-          "clips": [
-            {
-              "name": "助攻",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/3473f3fa5145403728061710960/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/3473f3fa5145403728061710960/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "抢断",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/a99f89c25145403728066208376/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/a99f89c25145403728066208376/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            },
-            {
-              "name": "抢断",
-              "url": "https://videoplayys.woaoocdn.com/8d5a10f0vodcq1317148588/c38c93795145403728070032089/playlist.f9.mp4",
-              "duration": 12.1,
-              "coverUrl": "https://videoplayys.woaoocdn.com/6443fe98vodtranscq1317148588/c38c93795145403728070032089/coverBySnapshot/coverBySnapshot_10_0.jpg"
-            }
-          ]
-        },
-        {
-          "球员": "安德玛",
-          "userId": 18930949,
-          "得分": 0,
-          "篮板": 0,
-          "助攻": 0,
-          "抢断": 0,
-          "盖帽": 0,
-          "失误": 0,
-          "犯规": 0,
-          "效率": 0,
-          "avatarUrl": "https://www.woaoo.net/nan",
-          "首发": false,
-          "team": "小宝出差队526"
-        },
-        {
-          "球员": "足球",
-          "userId": 18930942,
-          "得分": 0,
-          "篮板": 0,
-          "助攻": 0,
-          "抢断": 0,
-          "盖帽": 0,
-          "失误": 0,
-          "犯规": 0,
-          "效率": 0,
-          "avatarUrl": "https://www.woaoo.net/nan",
-          "首发": false,
-          "team": "小宝出差队526"
-        },
-        {
-          "球员": "0（灰裤子）",
-          "userId": 18930938,
-          "得分": 0,
-          "篮板": 0,
-          "助攻": 0,
-          "抢断": 0,
-          "盖帽": 0,
-          "失误": 0,
-          "犯规": 0,
-          "效率": 0,
-          "avatarUrl": "https://www.woaoo.net/nan",
-          "首发": false,
-          "team": "小宝出差队526"
-        },
-        {
-          "球员": "0",
-          "userId": 18930912,
-          "得分": 0,
-          "篮板": 0,
-          "助攻": 0,
-          "抢断": 0,
-          "盖帽": 0,
-          "失误": 0,
-          "犯规": 0,
-          "效率": 0,
-          "avatarUrl": "https://www.woaoo.net/nan",
-          "首发": false,
-          "team": "小宝出差队526"
-        },
-        {
-          "球员": "洪康伟",
-          "userId": 18930720,
-          "得分": 0,
-          "篮板": 0,
-          "助攻": 0,
-          "抢断": 0,
-          "盖帽": 0,
-          "失误": 0,
-          "犯规": 0,
-          "效率": 0,
-          "avatarUrl": "https://www.woaoo.net/nan",
-          "首发": false,
-          "team": "小宝出差队526"
-        },
-        {
-          "球员": NaN,
-          "userId": 0,
-          "得分": 0,
-          "篮板": 2,
-          "助攻": 0,
-          "抢断": 0,
-          "盖帽": 0,
-          "失误": 0,
-          "犯规": 0,
-          "效率": 2,
-          "avatarUrl": "https://www.woaoo.net/nan",
-          "首发": false,
-          "team": "小宝出差队526"
-        }
-      ],
-      "ourTeamStats": {
-        "得分": 122,
-        "两分命中率": 45.6,
-        "三分命中率": 20.0,
-        "篮板": 90,
-        "前板": 26,
-        "后板": 64,
-        "助攻": 37,
-        "抢断": 15,
-        "盖帽": 1,
-        "失误": 23,
-        "犯规": 20,
-        "罚球": "0/5",
-        "罚球命中率": 0.0
-      },
-      "oppTeamStats": {
-        "得分": 95,
-        "两分命中率": 31.4,
-        "三分命中率": 23.3,
-        "篮板": 98,
-        "前板": 38,
-        "后板": 60,
-        "助攻": 11,
-        "抢断": 7,
-        "盖帽": 1,
-        "失误": 25,
-        "犯规": 22,
-        "罚球": "0/7",
-        "罚球命中率": 0.0
-      },
-      "playbackUrl": null,
-      "highlightUrl": null,
-      "coverUrl": null,
-      "partName": null
-    },
-    {
       "scheduleId": 2287843,
       "date": "2026-05-29",
       "matchup": "季中赛1队 113:121 季中赛2队",
@@ -49194,7 +47527,7 @@
           "失误": 2,
           "犯规": 0,
           "效率": 67,
-          "avatarUrl": "https://www.woaoo.net/upload/bskt/player/headPath/20211231/7628fbda-e333-4f58-a6d8-614b12678557.JPG",
+          "avatarUrl": "https://www.woaoo.net/nan",
           "首发": false,
           "team": "浪里白条1129",
           "highlightUrl": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2465794_1_1-pro-reel-1920x1080-20261129200321463-2465794-USER-u324467-4397780.mp4",
@@ -49425,7 +47758,7 @@
           "失误": 8,
           "犯规": 0,
           "效率": 14,
-          "avatarUrl": "https://www.woaoo.net/upload/__qiniu_transfer__/9b09087b391607f96cb7138d38bb4a9c",
+          "avatarUrl": "https://www.woaoo.net/nan",
           "首发": false,
           "team": "浪里白条1129",
           "highlightUrl": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2465794_1_1-pro-reel-1920x1080-20261129195850763-2465794-USER-u17316584-4397774.mp4",
@@ -49548,7 +47881,7 @@
           "失误": 6,
           "犯规": 2,
           "效率": 29,
-          "avatarUrl": "https://www.woaoo.net/upload/__qiniu_transfer__/e8dbf1c3b524c6b6ecfbc4d2ff0ab2bd",
+          "avatarUrl": "https://www.woaoo.net/nan",
           "首发": false,
           "team": "浪里白条1129",
           "highlightUrl": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2465794_1_1-pro-reel-1920x1080-20261129200106113-2465794-USER-u3607616-4397781.mp4",
@@ -49701,7 +48034,7 @@
           "失误": 3,
           "犯规": 3,
           "效率": 12,
-          "avatarUrl": "https://www.woaoo.net/upload/bskt/player/headPath/20210730/a9e7e5a1ff95412cbc48cc73facd9944.png",
+          "avatarUrl": "https://www.woaoo.net/nan",
           "首发": false,
           "team": "浪里白条1129",
           "highlightUrl": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2465794_1_1-pro-reel-1920x1080-20261129195906387-2465794-USER-u4391795-4397777.mp4",
@@ -49806,7 +48139,7 @@
           "失误": 5,
           "犯规": 2,
           "效率": 10,
-          "avatarUrl": "https://www.woaoo.net/upload/__qiniu_transfer__/6ce9102c651c8074846fb328762b3b47",
+          "avatarUrl": "https://www.woaoo.net/nan",
           "首发": false,
           "team": "浪里白条1129",
           "highlightUrl": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2465794_1_1-pro-reel-1920x1080-20261129195840856-2465794-USER-u7676548-4397778.mp4",
@@ -49911,7 +48244,7 @@
           "失误": 6,
           "犯规": 0,
           "效率": 10,
-          "avatarUrl": "https://thirdwx.qlogo.cn/mmopen/vi_32/4zyIHHMzUReRtibyTF82x6l3ibl86YcCbAG8AQyibvIUMAWHurIe2nXo7Kh1cj9AXET0jQlicQQVMS3B4MaopXj0n2zic1uSbaHqAmF2f2fSGLEQ/132",
+          "avatarUrl": "https://www.woaoo.net/nan",
           "首发": false,
           "team": "浪里白条1129",
           "highlightUrl": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2465794_1_1-pro-reel-1920x1080-20261129195824186-2465794-USER-u16779705-4397783.mp4",
@@ -50010,7 +48343,7 @@
           "失误": 3,
           "犯规": 0,
           "效率": 7,
-          "avatarUrl": "https://thirdwx.qlogo.cn/mmopen/vi_32/Q0j4TwGTfTJJRxMMfLJTpHLsTMLJlGYswW2g6CUad7ic8kyzXcAn3xrOQuMx87LmNjH3Kev8gAw3zZpgZPGQrMg/132",
+          "avatarUrl": "https://www.woaoo.net/nan",
           "首发": false,
           "team": "浪里白条1129",
           "highlightUrl": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2465794-1350239-3607518-y3-11056905_inttryi2xi.mp4",
@@ -50049,7 +48382,7 @@
           "失误": 0,
           "犯规": 2,
           "效率": 30,
-          "avatarUrl": "https://www.woaoo.net/upload/__qiniu_transfer__/27f5da879ea4293a792da82754a59f1c",
+          "avatarUrl": "https://www.woaoo.net/nan",
           "首发": true,
           "team": "浪里白条1129",
           "highlightUrl": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2465794_1_1-pro-reel-1920x1080-20261129195841631-2465794-USER-u4956274-4397782.mp4",
@@ -50150,7 +48483,7 @@
           "失误": 3,
           "犯规": 1,
           "效率": 34,
-          "avatarUrl": "https://www.woaoo.net/upload/__qiniu_transfer__/sns/user/20210109ee5f28725f8f41269f4aed310cc92368.JPEG",
+          "avatarUrl": "https://www.woaoo.net/nan",
           "首发": false,
           "team": "魔紫仙境1129",
           "highlightUrl": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2465794_1_1-pro-reel-1920x1080-20261129200109747-2465794-USER-u3608133-4397779.mp4",
@@ -50450,7 +48783,7 @@
           "失误": 4,
           "犯规": 0,
           "效率": 18,
-          "avatarUrl": "https://www.woaoo.net/upload/__qiniu_transfer__/49491b7a135e1bedea7fb2e01aa45d65.png",
+          "avatarUrl": "https://www.woaoo.net/nan",
           "首发": false,
           "team": "魔紫仙境1129",
           "highlightUrl": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2465794_1_1-pro-reel-1920x1080-20261129195942362-2465794-USER-u10074064-4397775.mp4",
@@ -50579,7 +48912,7 @@
           "失误": 4,
           "犯规": 2,
           "效率": 20,
-          "avatarUrl": "https://www.woaoo.net/upload/__qiniu_transfer__/87b309fc01b3a9cf06d88f8e5e8b0457",
+          "avatarUrl": "https://www.woaoo.net/nan",
           "首发": false,
           "team": "魔紫仙境1129",
           "highlightUrl": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2465794_1_1-pro-reel-1920x1080-20261129200039189-2465794-USER-u3583528-4397786.mp4",
@@ -50702,7 +49035,7 @@
           "失误": 5,
           "犯规": 1,
           "效率": 32,
-          "avatarUrl": "https://www.woaoo.net/upload/__qiniu_transfer__/c93096699eab241c3ffd3032d1e5d8b2",
+          "avatarUrl": "https://www.woaoo.net/nan",
           "首发": false,
           "team": "魔紫仙境1129",
           "highlightUrl": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2465794_1_1-pro-reel-1920x1080-20261129195852977-2465794-USER-u260479-4397785.mp4",
@@ -50843,7 +49176,7 @@
           "失误": 1,
           "犯规": 0,
           "效率": 8,
-          "avatarUrl": "https://www.woaoo.net/upload/__qiniu_transfer__/27f5da879ea4293a792da82754a59f1c",
+          "avatarUrl": "https://www.woaoo.net/nan",
           "首发": false,
           "team": "魔紫仙境1129",
           "highlightUrl": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2465794_1_1-pro-reel-1920x1080-20261129195841631-2465794-USER-u4956274-4397782.mp4",
@@ -50942,7 +49275,7 @@
           "失误": 2,
           "犯规": 2,
           "效率": 9,
-          "avatarUrl": "https://www.woaoo.net/upload/__qiniu_transfer__/19d499c998d608347e5b8bb5bf3134dc",
+          "avatarUrl": "https://www.woaoo.net/nan",
           "首发": false,
           "team": "魔紫仙境1129",
           "highlightUrl": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2465794_1_1-pro-reel-1920x1080-20261129195928245-2465794-USER-u7581160-4397784.mp4",
@@ -51029,7 +49362,7 @@
           "失误": 0,
           "犯规": 1,
           "效率": -15,
-          "avatarUrl": "https://www.woaoo.net/upload/__qiniu_transfer__/65edc885ebfd71dd922b53e61f7ea489",
+          "avatarUrl": "https://www.woaoo.net/nan",
           "首发": false,
           "team": "魔紫仙境1129",
           "highlightUrl": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2465794-1350240-3583343-y3-11056873_jvi5vs9ssh.mp4",
@@ -51086,29 +49419,1777 @@
       "highlightUrl": null,
       "coverUrl": null,
       "partName": null
+    },
+    {
+      "scheduleId": 2475076,
+      "date": "2026-12-11",
+      "matchup": "浪里白条1211 116:131 魔紫仙境1211",
+      "ourTeam": "浪里白条1211",
+      "opponent": "魔紫仙境1211",
+      "ourScore": 116,
+      "oppScore": 131,
+      "win": false,
+      "topScorers": [
+        {
+          "球员": "吴金潮",
+          "得分": 49,
+          "篮板": 30,
+          "助攻": 10
+        },
+        {
+          "球员": "张梓辰",
+          "得分": 21,
+          "篮板": 24,
+          "助攻": 4
+        },
+        {
+          "球员": "张加洪",
+          "得分": 16,
+          "篮板": 6,
+          "助攻": 2
+        },
+        {
+          "球员": "谢斌",
+          "得分": 10,
+          "篮板": 8,
+          "助攻": 3
+        },
+        {
+          "球员": "梁海翔",
+          "得分": 10,
+          "篮板": 5,
+          "助攻": 1
+        }
+      ],
+      "players": [
+        {
+          "球员": "吴金潮",
+          "userId": 324467,
+          "得分": 49,
+          "篮板": 30,
+          "助攻": 10,
+          "抢断": 0,
+          "盖帽": 3,
+          "失误": 9,
+          "犯规": 1,
+          "效率": 61,
+          "avatarUrl": "https://www.woaoo.net/upload/bskt/player/headPath/20211231/7628fbda-e333-4f58-a6d8-614b12678557.JPG",
+          "首发": false,
+          "team": "浪里白条1211",
+          "highlightUrl": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2475076_1_1-pro-reel-1920x1080-20261211203414017-2475076-USER-u324467-4433029.mp4",
+          "highlightCover": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211182001-s_2475076_1_1-pro-11182345-_gx84pw.jpg",
+          "highlightName": "吴金潮个人集锦",
+          "highlightCount": 35,
+          "clips": [
+            {
+              "name": "吴金潮个人集锦",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2475076_1_1-pro-reel-1920x1080-20261211203414017-2475076-USER-u324467-4433029.mp4",
+              "duration": 408.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211182001-s_2475076_1_1-pro-11182345-_gx84pw.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-324467-y-11182345_eyfwvi47fi.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211182001-s_2475076_1_1-pro-11182345-_gx84pw.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-2649122-y-11182371_v7w1wftsmo.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211182241-s_2475076_1_1-pro-11182371-_0ta0wc.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-2649122-y-11182376_jxlstr266s.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211182322-s_2475076_1_1-pro-11182376-_n4f5o0.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-3607518-y-11182394_34fmqrz2b8.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211182513-s_2475076_1_1-pro-11182394-_tink8o.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-2649122-y-11182415_yel1pa9z6r.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211182815-s_2475076_1_1-pro-11182415-_cxelnf.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-324467-y-11182430_1esq7thquj.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211182930-s_2475076_1_1-pro-11182430-_1m7att.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-324467-y-11182441_kt5zzl2mol.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211183031-s_2475076_1_1-pro-11182441-_fhdpae.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-3607595-y-11182459_88gadgw3td.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211183242-s_2475076_1_1-pro-11182459-_n6rssn.jpg"
+            },
+            {
+              "name": "盖帽",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-324467-b-11182467_t9ddnbr21j.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_b-20261211183341-s_2475076_1_1-pro-11182467-_0mfjr2.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-3528713-y-11182526_ic8kc84mz2.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211184040-s_2475076_1_1-pro-11182526-_pyuogl.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-3528713-y-11182533_bv3ga4z07l.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211184149-s_2475076_1_1-pro-11182533-_4rmtab.jpg"
+            },
+            {
+              "name": "盖帽",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-324467-b-11182705_fyynzv41eq.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_b-20261211190100-s_2475076_1_1-pro-11182705-_fv27cs.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-324467-y-11182763_iyvjp8cc4w.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211190619-s_2475076_1_1-pro-11182763-_2e4yj7.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-324467-y-11182784_0h1ch8jafj.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211190804-s_2475076_1_1-pro-11182784-_qpr7vm.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-324467-y-11182802_iek84agbls.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211190929-s_2475076_1_1-pro-11182802-_jedo80.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-324467-y-11182820_weshwajikc.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211191051-s_2475076_1_1-pro-11182820-_0d7mww.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-2649122-y-11182881_i7hfp6u8xu.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211191529-s_2475076_1_1-pro-11182881-_h1siif.jpg"
+            },
+            {
+              "name": "盖帽",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-324467-b-11182892_qibqh5w8hv.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_b-20261211191713-s_2475076_1_1-pro-11182892-_ykfh35.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-324467-y-11182897_3claxx10p3.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211191758-s_2475076_1_1-pro-11182897-_vgbfmx.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-324467-y-11183003_tfxfmx00at.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211192543-s_2475076_1_1-pro-11183003-_cup111.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-324467-y-11183035_7yxk1kzfay.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211192829-s_2475076_1_1-pro-11183035-_cqc73k.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-324467-y-11183053_nalcap34vf.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211192939-s_2475076_1_1-pro-11183053-_i9neu5.jpg"
+            },
+            {
+              "name": "3分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-324467-y3-11183099_sznagpz1x9.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211193235-s_2475076_1_1-pro-11183099-_lf9piv.jpg"
+            },
+            {
+              "name": "3分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-324467-y3-11183117_pgyazx7u0k.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211193336-s_2475076_1_1-pro-11183117-_u0g9kq.jpg"
+            },
+            {
+              "name": "3分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-324467-y3-11183134_ju5jkf74ky.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211193428-s_2475076_1_1-pro-11183134-_g7yzi1.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-2649122-y-11183161_69cn98x2rc.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211193719-s_2475076_1_1-pro-11183161-_apq81o.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-324467-y-11183234_k65i61atgf.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211194105-s_2475076_1_1-pro-11183234-_jawmit.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-324467-y-11183265_lewu1hmg1d.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211194222-s_2475076_1_1-pro-11183265-_496tn3.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-324467-y-11183315_w135usymee.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211194430-s_2475076_1_1-pro-11183315-_wonole.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-324467-y-11183338_el3d4wrpb0.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211194534-s_2475076_1_1-pro-11183338-_idywoj.jpg"
+            },
+            {
+              "name": "3分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-324467-y3-11183409_qpdj49d9ac.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211194855-s_2475076_1_1-pro-11183409-_leugp2.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-324467-y-11183435_vouv4bql3j.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211195055-s_2475076_1_1-pro-11183435-_6q1y8h.jpg"
+            },
+            {
+              "name": "3分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-324467-y3-11183442_4nfws47hfo.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211195117-s_2475076_1_1-pro-11183442-_kdo2mr.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-17316584-y-11183485_a0vravblys.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211195326-s_2475076_1_1-pro-11183485-_sdaevv.jpg"
+            }
+          ]
+        },
+        {
+          "球员": "张梓辰",
+          "userId": 2649122,
+          "得分": 21,
+          "篮板": 24,
+          "助攻": 4,
+          "抢断": 1,
+          "盖帽": 1,
+          "失误": 4,
+          "犯规": 1,
+          "效率": 36,
+          "avatarUrl": "https://www.woaoo.net/upload/__qiniu_transfer__/643112563a2c1f5f017cfd7f8a50a2e2",
+          "首发": false,
+          "team": "浪里白条1211",
+          "highlightUrl": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2475076_1_1-pro-reel-1920x1080-20261211202841177-2475076-USER-u2649122-4433025.mp4",
+          "highlightCover": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211181911-s_2475076_1_1-pro-11182335-_7n0llt.jpg",
+          "highlightName": "张梓辰个人集锦",
+          "highlightCount": 17,
+          "clips": [
+            {
+              "name": "张梓辰个人集锦",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2475076_1_1-pro-reel-1920x1080-20261211202841177-2475076-USER-u2649122-4433025.mp4",
+              "duration": 183.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211181911-s_2475076_1_1-pro-11182335-_7n0llt.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-2649122-y-11182335_368nwtn76m.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211181911-s_2475076_1_1-pro-11182335-_7n0llt.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-2649122-y-11182371_v7w1wftsmo.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211182241-s_2475076_1_1-pro-11182371-_0ta0wc.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-2649122-y-11182376_jxlstr266s.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211182322-s_2475076_1_1-pro-11182376-_n4f5o0.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-2649122-y-11182415_yel1pa9z6r.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211182815-s_2475076_1_1-pro-11182415-_cxelnf.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-3607595-y-11182424_8yfzcod84w.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211182849-s_2475076_1_1-pro-11182424-_rdbqek.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-324467-y-11182441_kt5zzl2mol.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211183031-s_2475076_1_1-pro-11182441-_fhdpae.jpg"
+            },
+            {
+              "name": "3分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-2649122-y3-11182453_uwuznxux71.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211183202-s_2475076_1_1-pro-11182453-_ut4oub.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-3528713-y-11182540_i18moq15ml.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211184259-s_2475076_1_1-pro-11182540-_qbucxe.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-2649122-y-11182596_23v13h4np6.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211184846-s_2475076_1_1-pro-11182596-_08mdtb.jpg"
+            },
+            {
+              "name": "盖帽",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-2649122-b-11182756_ucgk9a9nbe.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_b-20261211190555-s_2475076_1_1-pro-11182756-_m9fise.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-2649122-y-11182827_bgyh3nz4ko.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211191124-s_2475076_1_1-pro-11182827-_9jo6ws.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-2649122-y-11182881_i7hfp6u8xu.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211191529-s_2475076_1_1-pro-11182881-_h1siif.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-2649122-y-11183161_69cn98x2rc.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211193719-s_2475076_1_1-pro-11183161-_apq81o.jpg"
+            },
+            {
+              "name": "抢断",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-2649122-s-11183276_w95wzwudgx.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_s-20261211194253-s_2475076_1_1-pro-11183276-_cefzvk.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-3528713-y-11183278_0va7fwf2t9.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211194256-s_2475076_1_1-pro-11183278-_0ro192.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-2649122-y-11183367_n8auxzdwtc.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211194652-s_2475076_1_1-pro-11183367-_0pmtwq.jpg"
+            }
+          ]
+        },
+        {
+          "球员": "张加洪",
+          "userId": 3528713,
+          "得分": 16,
+          "篮板": 6,
+          "助攻": 2,
+          "抢断": 0,
+          "盖帽": 1,
+          "失误": 1,
+          "犯规": 5,
+          "效率": 13,
+          "avatarUrl": "https://www.woaoo.net/upload/__qiniu_transfer__/49491b7a135e1bedea7fb2e01aa45d65.png",
+          "首发": false,
+          "team": "浪里白条1211",
+          "highlightUrl": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2475076_1_1-pro-reel-1920x1080-20261211202849918-2475076-USER-u3528713-4433033.mp4",
+          "highlightCover": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_b-20261211183716-s_2475076_1_1-pro-11182488-_fipprr.jpg",
+          "highlightName": "张加洪个人集锦",
+          "highlightCount": 12,
+          "clips": [
+            {
+              "name": "张加洪个人集锦",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2475076_1_1-pro-reel-1920x1080-20261211202849918-2475076-USER-u3528713-4433033.mp4",
+              "duration": 132.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_b-20261211183716-s_2475076_1_1-pro-11182488-_fipprr.jpg"
+            },
+            {
+              "name": "盖帽",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-3528713-b-11182488_6jia17xqky.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_b-20261211183716-s_2475076_1_1-pro-11182488-_fipprr.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-17316584-y-11182520_imaqkfvpxb.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211184009-s_2475076_1_1-pro-11182520-_h0pvnu.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-3528713-y-11182526_ic8kc84mz2.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211184040-s_2475076_1_1-pro-11182526-_pyuogl.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-3528713-y-11182533_bv3ga4z07l.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211184149-s_2475076_1_1-pro-11182533-_4rmtab.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-3528713-y-11182540_i18moq15ml.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211184259-s_2475076_1_1-pro-11182540-_qbucxe.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-3528713-y-11182640_xp0zhyovi9.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211185344-s_2475076_1_1-pro-11182640-_4omasc.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-3528713-y-11182970_uzj71gue1f.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211192329-s_2475076_1_1-pro-11182970-_t150uf.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-3528713-y-11183008_b2j3pl1sz7.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211192612-s_2475076_1_1-pro-11183008-_tv3e6c.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-3528713-y-11183086_kzsub02zdn.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211193150-s_2475076_1_1-pro-11183086-_3xr5aw.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-3528713-y-11183278_0va7fwf2t9.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211194256-s_2475076_1_1-pro-11183278-_0ro192.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-324467-y-11183315_w135usymee.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211194430-s_2475076_1_1-pro-11183315-_wonole.jpg"
+            }
+          ]
+        },
+        {
+          "球员": "谢斌",
+          "userId": 3607595,
+          "得分": 10,
+          "篮板": 8,
+          "助攻": 3,
+          "抢断": 0,
+          "盖帽": 0,
+          "失误": 3,
+          "犯规": 0,
+          "效率": 7,
+          "avatarUrl": "https://thirdwx.qlogo.cn/mmopen/vi_32/DYAIOgq83eoFGKyniaLjSyib2uoOshXkPeZlAChm2MaiaL0WGc5Np9ThqK8ttvDeAZCL2MtRqDicFqBHQZ52v0VicSQ/132",
+          "首发": true,
+          "team": "浪里白条1211",
+          "highlightUrl": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2475076_1_1-pro-reel-1920x1080-20261211202818919-2475076-USER-u3607595-4433034.mp4",
+          "highlightCover": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211182544-s_2475076_1_1-pro-11182400-_elwskn.jpg",
+          "highlightName": "谢斌个人集锦",
+          "highlightCount": 9,
+          "clips": [
+            {
+              "name": "谢斌个人集锦",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2475076_1_1-pro-reel-1920x1080-20261211202818919-2475076-USER-u3607595-4433034.mp4",
+              "duration": 96.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211182544-s_2475076_1_1-pro-11182400-_elwskn.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-3607595-y-11182400_z17w4iy8ub.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211182544-s_2475076_1_1-pro-11182400-_elwskn.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-3607595-y-11182424_8yfzcod84w.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211182849-s_2475076_1_1-pro-11182424-_rdbqek.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-2649122-y3-11182453_uwuznxux71.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211183202-s_2475076_1_1-pro-11182453-_ut4oub.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-3607595-y-11182459_88gadgw3td.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211183242-s_2475076_1_1-pro-11182459-_n6rssn.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-3607595-y-11182464_k456ccpo2f.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211183303-s_2475076_1_1-pro-11182464-_xpn3v5.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-3528713-y-11182970_uzj71gue1f.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211192329-s_2475076_1_1-pro-11182970-_t150uf.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-3607595-y-11182992_9zl60gz827.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211192500-s_2475076_1_1-pro-11182992-_olku0f.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-3528713-y-11183008_b2j3pl1sz7.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211192612-s_2475076_1_1-pro-11183008-_tv3e6c.jpg"
+            }
+          ]
+        },
+        {
+          "球员": "梁海翔",
+          "userId": 17316584,
+          "得分": 10,
+          "篮板": 5,
+          "助攻": 1,
+          "抢断": 2,
+          "盖帽": 0,
+          "失误": 2,
+          "犯规": 2,
+          "效率": 5,
+          "avatarUrl": "https://www.woaoo.net/upload/__qiniu_transfer__/9b09087b391607f96cb7138d38bb4a9c",
+          "首发": false,
+          "team": "浪里白条1211",
+          "highlightUrl": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2475076_1_1-pro-reel-1920x1080-20261211202449027-2475076-USER-u17316584-4433022.mp4",
+          "highlightCover": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_s-20261211183824-s_2475076_1_1-pro-11182500-_ljfs0z.jpg",
+          "highlightName": "梁海翔个人集锦",
+          "highlightCount": 9,
+          "clips": [
+            {
+              "name": "梁海翔个人集锦",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2475076_1_1-pro-reel-1920x1080-20261211202449027-2475076-USER-u17316584-4433022.mp4",
+              "duration": 96.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_s-20261211183824-s_2475076_1_1-pro-11182500-_ljfs0z.jpg"
+            },
+            {
+              "name": "抢断",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-17316584-s-11182500_2ory19zazc.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_s-20261211183824-s_2475076_1_1-pro-11182500-_ljfs0z.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-17316584-y-11182520_imaqkfvpxb.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211184009-s_2475076_1_1-pro-11182520-_h0pvnu.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-17316584-y-11182669_drgv8pgend.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211185648-s_2475076_1_1-pro-11182669-_4ii0hw.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-20252950-y-11182935_rjrcqc7ptq.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211192030-s_2475076_1_1-pro-11182935-_o7kyi1.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-17316584-y-11182947_f8u5st72ld.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211192133-s_2475076_1_1-pro-11182947-_tfwp9u.jpg"
+            },
+            {
+              "name": "抢断",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-17316584-s-11182952_dld7btrx91.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_s-20261211192220-s_2475076_1_1-pro-11182952-_j9h6yr.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-17316584-y-11183064_fsb1iy5rj6.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211193035-s_2475076_1_1-pro-11183064-_glomu5.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-17316584-y-11183485_a0vravblys.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211195326-s_2475076_1_1-pro-11183485-_sdaevv.jpg"
+            }
+          ]
+        },
+        {
+          "球员": "郑民",
+          "userId": 10074064,
+          "得分": 6,
+          "篮板": 6,
+          "助攻": 0,
+          "抢断": 0,
+          "盖帽": 0,
+          "失误": 0,
+          "犯规": 1,
+          "效率": 4,
+          "avatarUrl": "https://www.woaoo.net/upload/__qiniu_transfer__/49491b7a135e1bedea7fb2e01aa45d65.png",
+          "首发": false,
+          "team": "浪里白条1211",
+          "highlightUrl": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-10074064-y-11182607_9bp9oc1dh2.mp4",
+          "highlightCover": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211185023-s_2475076_1_1-pro-11182607-_4wwq19.jpg",
+          "highlightName": "2分命中",
+          "highlightCount": 3,
+          "clips": [
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-10074064-y-11182607_9bp9oc1dh2.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211185023-s_2475076_1_1-pro-11182607-_4wwq19.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-10074064-y-11182698_nzl2w1usi9.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211185955-s_2475076_1_1-pro-11182698-_ccvzz4.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-10074064-y-11182746_dx5voj9ppy.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211190508-s_2475076_1_1-pro-11182746-_wulnv9.jpg"
+            }
+          ]
+        },
+        {
+          "球员": "张加清",
+          "userId": 20252950,
+          "得分": 2,
+          "篮板": 4,
+          "助攻": 2,
+          "抢断": 0,
+          "盖帽": 0,
+          "失误": 1,
+          "犯规": 0,
+          "效率": 0,
+          "avatarUrl": "https://www.woaoo.net/nan",
+          "首发": false,
+          "team": "浪里白条1211",
+          "highlightUrl": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-2649122-y-11182596_23v13h4np6.mp4",
+          "highlightCover": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211184846-s_2475076_1_1-pro-11182596-_08mdtb.jpg",
+          "highlightName": "助攻",
+          "highlightCount": 3,
+          "clips": [
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-2649122-y-11182596_23v13h4np6.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211184846-s_2475076_1_1-pro-11182596-_08mdtb.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-20252950-y-11182935_rjrcqc7ptq.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211192030-s_2475076_1_1-pro-11182935-_o7kyi1.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-324467-y-11183035_7yxk1kzfay.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211192829-s_2475076_1_1-pro-11183035-_cqc73k.jpg"
+            }
+          ]
+        },
+        {
+          "球员": "王亚闽",
+          "userId": 3607518,
+          "得分": 2,
+          "篮板": 6,
+          "助攻": 1,
+          "抢断": 0,
+          "盖帽": 0,
+          "失误": 2,
+          "犯规": 1,
+          "效率": -1,
+          "avatarUrl": "https://thirdwx.qlogo.cn/mmopen/vi_32/Q0j4TwGTfTJJRxMMfLJTpHLsTMLJlGYswW2g6CUad7ic8kyzXcAn3xrOQuMx87LmNjH3Kev8gAw3zZpgZPGQrMg/132",
+          "首发": false,
+          "team": "浪里白条1211",
+          "highlightUrl": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-324467-y-11182345_eyfwvi47fi.mp4",
+          "highlightCover": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211182001-s_2475076_1_1-pro-11182345-_gx84pw.jpg",
+          "highlightName": "助攻",
+          "highlightCount": 2,
+          "clips": [
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-324467-y-11182345_eyfwvi47fi.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211182001-s_2475076_1_1-pro-11182345-_gx84pw.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-3607518-y-11182394_34fmqrz2b8.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211182513-s_2475076_1_1-pro-11182394-_tink8o.jpg"
+            }
+          ]
+        },
+        {
+          "球员": "林坤杰",
+          "userId": 3608133,
+          "得分": 0,
+          "篮板": 10,
+          "助攻": 5,
+          "抢断": 0,
+          "盖帽": 1,
+          "失误": 5,
+          "犯规": 1,
+          "效率": 6,
+          "avatarUrl": "https://www.woaoo.net/upload/__qiniu_transfer__/sns/user/20210109ee5f28725f8f41269f4aed310cc92368.JPEG",
+          "首发": false,
+          "team": "浪里白条1211",
+          "highlightUrl": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2475076_1_1-pro-reel-1920x1080-20261211202653644-2475076-USER-u3608133-4433028.mp4",
+          "highlightCover": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211185023-s_2475076_1_1-pro-11182607-_4wwq19.jpg",
+          "highlightName": "林坤杰个人集锦",
+          "highlightCount": 7,
+          "clips": [
+            {
+              "name": "林坤杰个人集锦",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2475076_1_1-pro-reel-1920x1080-20261211202653644-2475076-USER-u3608133-4433028.mp4",
+              "duration": 66.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211185023-s_2475076_1_1-pro-11182607-_4wwq19.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-10074064-y-11182607_9bp9oc1dh2.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211185023-s_2475076_1_1-pro-11182607-_4wwq19.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-10074064-y-11182746_dx5voj9ppy.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211190508-s_2475076_1_1-pro-11182746-_wulnv9.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-324467-y-11182802_iek84agbls.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211190929-s_2475076_1_1-pro-11182802-_jedo80.jpg"
+            },
+            {
+              "name": "盖帽",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-3608133-b-11182818_ntv14z44ka.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_b-20261211191045-s_2475076_1_1-pro-11182818-_4lb8pd.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-324467-y-11182820_weshwajikc.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211191051-s_2475076_1_1-pro-11182820-_0d7mww.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356754-324467-y3-11183099_sznagpz1x9.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211193235-s_2475076_1_1-pro-11183099-_lf9piv.jpg"
+            }
+          ]
+        }
+      ],
+      "oppPlayers": [
+        {
+          "球员": "林沛",
+          "userId": 2319625,
+          "得分": 31,
+          "篮板": 11,
+          "助攻": 3,
+          "抢断": 2,
+          "盖帽": 0,
+          "失误": 2,
+          "犯规": 5,
+          "效率": 22,
+          "avatarUrl": "https://www.woaoo.net/nan",
+          "首发": true,
+          "team": "魔紫仙境1211",
+          "highlightUrl": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2475076_1_1-pro-reel-1920x1080-20261211202720760-2475076-USER-u2319625-4433024.mp4",
+          "highlightCover": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_s-20261211183704-s_2475076_1_1-pro-11182485-_brsom6.jpg",
+          "highlightName": "林沛个人集锦",
+          "highlightCount": 21,
+          "clips": [
+            {
+              "name": "林沛个人集锦",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2475076_1_1-pro-reel-1920x1080-20261211202720760-2475076-USER-u2319625-4433024.mp4",
+              "duration": 240.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_s-20261211183704-s_2475076_1_1-pro-11182485-_brsom6.jpg"
+            },
+            {
+              "name": "抢断",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-2319625-s-11182485_8u81mvekb0.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_s-20261211183704-s_2475076_1_1-pro-11182485-_brsom6.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-4391795-y-11182494_csxn1jd0dz.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211183759-s_2475076_1_1-pro-11182494-_wevmu2.jpg"
+            },
+            {
+              "name": "3分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-2319625-y3-11182505_8j1yi1da6u.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211183852-s_2475076_1_1-pro-11182505-_ywrj7f.jpg"
+            },
+            {
+              "name": "抢断",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-2319625-s-11182515_ooa8gb8d1t.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_s-20261211183928-s_2475076_1_1-pro-11182515-_cotzou.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-4391795-y-11182528_0zilcmtanz.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211184050-s_2475076_1_1-pro-11182528-_llgy8j.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-2319625-y-11182555_a8p8kijdom.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211184422-s_2475076_1_1-pro-11182555-_kyuq54.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-2319625-y-11182558_cdnr1h6yn7.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211184446-s_2475076_1_1-pro-11182558-_cpw9mj.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-2319625-y-11182599_ml23t8hija.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211184909-s_2475076_1_1-pro-11182599-_x0d8z5.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-2319625-y-11182603_zfr03qqu29.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211184937-s_2475076_1_1-pro-11182603-_6a5ts8.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-2319625-y-11182621_yte9br7kjx.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211185151-s_2475076_1_1-pro-11182621-_rwftuq.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-2319625-y-11182627_swozpvkgot.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211185223-s_2475076_1_1-pro-11182627-_y6zw73.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-2319625-y-11182644_t2v0naljqq.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211185404-s_2475076_1_1-pro-11182644-_hpqva5.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-2319625-y-11182956_tod2sfx7w0.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211192231-s_2475076_1_1-pro-11182956-_hjs8fg.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-2319625-y-11183057_m5q06red0o.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211192948-s_2475076_1_1-pro-11183057-_q3rbap.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-2319625-y-11183151_0sxe3coaow.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211193618-s_2475076_1_1-pro-11183151-_unxg3n.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-2319625-y-11183177_ved3od10q7.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211193823-s_2475076_1_1-pro-11183177-_t7wye3.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-2319625-y-11183212_4z5ug4b4jw.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211193952-s_2475076_1_1-pro-11183212-_74grnz.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-2319625-y-11183255_rguxroj0xz.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211194157-s_2475076_1_1-pro-11183255-_e0o9ht.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-260479-y3-11183329_i9z9zsjebg.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211194506-s_2475076_1_1-pro-11183329-_v9yxz3.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-2319625-y-11183433_m492g5towt.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211195047-s_2475076_1_1-pro-11183433-_92pl05.jpg"
+            }
+          ]
+        },
+        {
+          "球员": "赖鹏舟",
+          "userId": 260479,
+          "得分": 31,
+          "篮板": 12,
+          "助攻": 4,
+          "抢断": 2,
+          "盖帽": 0,
+          "失误": 0,
+          "犯规": 0,
+          "效率": 33,
+          "avatarUrl": "https://www.woaoo.net/upload/__qiniu_transfer__/c93096699eab241c3ffd3032d1e5d8b2",
+          "首发": false,
+          "team": "魔紫仙境1211",
+          "highlightUrl": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2475076_1_1-pro-reel-1920x1080-20261211203209187-2475076-USER-u260479-4433035.mp4",
+          "highlightCover": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211181452-s_2475076_1_1-pro-11182293-_kdw3f4.jpg",
+          "highlightName": "赖鹏舟个人集锦",
+          "highlightCount": 21,
+          "clips": [
+            {
+              "name": "赖鹏舟个人集锦",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2475076_1_1-pro-reel-1920x1080-20261211203209187-2475076-USER-u260479-4433035.mp4",
+              "duration": 232.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211181452-s_2475076_1_1-pro-11182293-_kdw3f4.jpg"
+            },
+            {
+              "name": "3分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-260479-y3-11182293_vw6ax0n2qi.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211181452-s_2475076_1_1-pro-11182293-_kdw3f4.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-260479-y-11182297_iwipdjg22k.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211181512-s_2475076_1_1-pro-11182297-_tzi4ef.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-260479-y-11182304_qe3uywwody.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211181550-s_2475076_1_1-pro-11182304-_k72k2h.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-260479-y-11182310_hmlojk8h6l.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211181641-s_2475076_1_1-pro-11182310-_cgtww8.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-260479-y-11182370_5j4njqqc5y.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211182231-s_2475076_1_1-pro-11182370-_pse4ak.jpg"
+            },
+            {
+              "name": "3分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-260479-y3-11182398_6vxwx1ts63.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211182533-s_2475076_1_1-pro-11182398-_4yvt5h.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-260479-y-11182450_ukvoajf9yf.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211183140-s_2475076_1_1-pro-11182450-_kyekah.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-12396247-y-11182693_195ldoqz8u.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211185938-s_2475076_1_1-pro-11182693-_yx0r15.jpg"
+            },
+            {
+              "name": "抢断",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-260479-s-11182715_m231jlgwel.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_s-20261211190148-s_2475076_1_1-pro-11182715-_csof3x.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-260479-y-11182721_p6hte3c8qi.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211190159-s_2475076_1_1-pro-11182721-_jysrqw.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-260479-y-11182734_30trddjc44.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211190319-s_2475076_1_1-pro-11182734-_4xmyeh.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-12396247-y3-11182743_r9c93577ay.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211190449-s_2475076_1_1-pro-11182743-_mt161z.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-3607616-y3-11182871_61x6h0o01e.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211191451-s_2475076_1_1-pro-11182871-_rvlzrr.jpg"
+            },
+            {
+              "name": "抢断",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-260479-s-11182874_gvvu8t2fm5.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_s-20261211191506-s_2475076_1_1-pro-11182874-_vcgddy.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-260479-y-11182876_c3f2w5xaj9.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211191511-s_2475076_1_1-pro-11182876-_z2vv51.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-260479-y-11182883_bsz4qo39l5.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211191537-s_2475076_1_1-pro-11182883-_ce9xi9.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-12396247-y3-11183139_v4hu6gokpl.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211193509-s_2475076_1_1-pro-11183139-_d3dn4v.jpg"
+            },
+            {
+              "name": "3分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-260479-y3-11183329_i9z9zsjebg.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211194506-s_2475076_1_1-pro-11183329-_v9yxz3.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-260479-y-11183395_1oddtia07g.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211194813-s_2475076_1_1-pro-11183395-_zltvot.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-260479-y-11183519_setaf2wm0q.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211195524-s_2475076_1_1-pro-11183519-_5xe1pn.jpg"
+            }
+          ]
+        },
+        {
+          "球员": "戴勍炜",
+          "userId": 12396247,
+          "得分": 25,
+          "篮板": 4,
+          "助攻": 7,
+          "抢断": 4,
+          "盖帽": 0,
+          "失误": 2,
+          "犯规": 4,
+          "效率": 15,
+          "avatarUrl": "https://www.woaoo.net/upload/__qiniu_transfer__/5a23794903ec4897c48d1146c1008dd1",
+          "首发": false,
+          "team": "魔紫仙境1211",
+          "highlightUrl": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2475076_1_1-pro-reel-1920x1080-20261211202805642-2475076-USER-u12396247-4433026.mp4",
+          "highlightCover": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211181512-s_2475076_1_1-pro-11182297-_tzi4ef.jpg",
+          "highlightName": "戴勍炜个人集锦",
+          "highlightCount": 21,
+          "clips": [
+            {
+              "name": "戴勍炜个人集锦",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2475076_1_1-pro-reel-1920x1080-20261211202805642-2475076-USER-u12396247-4433026.mp4",
+              "duration": 217.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211181512-s_2475076_1_1-pro-11182297-_tzi4ef.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-260479-y-11182297_iwipdjg22k.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211181512-s_2475076_1_1-pro-11182297-_tzi4ef.jpg"
+            },
+            {
+              "name": "抢断",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-12396247-s-11182353_yj617nxogd.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_s-20261211182113-s_2475076_1_1-pro-11182353-_65ur5u.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-7581160-y-11182389_rewxqon2k4.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211182445-s_2475076_1_1-pro-11182389-_0nes4n.jpg"
+            },
+            {
+              "name": "抢断",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-12396247-s-11182391_vivbl3gkqw.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_s-20261211182453-s_2475076_1_1-pro-11182391-_xlec8e.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-12396247-y-11182392_hqnnyc0kzq.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211182457-s_2475076_1_1-pro-11182392-_dcdla2.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-260479-y3-11182398_6vxwx1ts63.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211182533-s_2475076_1_1-pro-11182398-_4yvt5h.jpg"
+            },
+            {
+              "name": "3分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-12396247-y3-11182405_fy0vigygoo.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211182629-s_2475076_1_1-pro-11182405-_08lwq4.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-12396247-y-11182472_m3stlerrpg.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211183421-s_2475076_1_1-pro-11182472-_6gm2un.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-4956274-y-11182655_572lshv5hk.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211185521-s_2475076_1_1-pro-11182655-_ngkxp8.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-4956274-y-11182672_3270yeijsk.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211185718-s_2475076_1_1-pro-11182672-_wi1udf.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-12396247-y-11182693_195ldoqz8u.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211185938-s_2475076_1_1-pro-11182693-_yx0r15.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-12396247-y-11182702_o62biclxkh.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211190020-s_2475076_1_1-pro-11182702-_iubm97.jpg"
+            },
+            {
+              "name": "抢断",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-12396247-s-11182726_q76ah6i0p4.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_s-20261211190222-s_2475076_1_1-pro-11182726-_5c52fp.jpg"
+            },
+            {
+              "name": "3分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-12396247-y3-11182729_q0sl0bhppf.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211190227-s_2475076_1_1-pro-11182729-_wx945y.jpg"
+            },
+            {
+              "name": "3分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-12396247-y3-11182743_r9c93577ay.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211190449-s_2475076_1_1-pro-11182743-_mt161z.jpg"
+            },
+            {
+              "name": "3分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-12396247-y3-11183139_v4hu6gokpl.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211193509-s_2475076_1_1-pro-11183139-_d3dn4v.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-2319625-y-11183151_0sxe3coaow.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211193618-s_2475076_1_1-pro-11183151-_unxg3n.jpg"
+            },
+            {
+              "name": "3分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-12396247-y3-11183228_tkg4av4wmh.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211194045-s_2475076_1_1-pro-11183228-_hfthtf.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-12396247-y-11183451_57wczy8kwd.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211195203-s_2475076_1_1-pro-11183451-_j479zj.jpg"
+            },
+            {
+              "name": "抢断",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-12396247-s-11183453_h1wg658lgq.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_s-20261211195211-s_2475076_1_1-pro-11183453-_1uldbb.jpg"
+            }
+          ]
+        },
+        {
+          "球员": "陈汉宗",
+          "userId": 4391795,
+          "得分": 14,
+          "篮板": 9,
+          "助攻": 1,
+          "抢断": 0,
+          "盖帽": 0,
+          "失误": 1,
+          "犯规": 0,
+          "效率": 8,
+          "avatarUrl": "https://www.woaoo.net/upload/bskt/player/headPath/20210730/a9e7e5a1ff95412cbc48cc73facd9944.png",
+          "首发": false,
+          "team": "魔紫仙境1211",
+          "highlightUrl": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2475076_1_1-pro-reel-1920x1080-20261211202704140-2475076-USER-u4391795-4433027.mp4",
+          "highlightCover": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211183759-s_2475076_1_1-pro-11182494-_wevmu2.jpg",
+          "highlightName": "陈汉宗个人集锦",
+          "highlightCount": 9,
+          "clips": [
+            {
+              "name": "陈汉宗个人集锦",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2475076_1_1-pro-reel-1920x1080-20261211202704140-2475076-USER-u4391795-4433027.mp4",
+              "duration": 96.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211183759-s_2475076_1_1-pro-11182494-_wevmu2.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-4391795-y-11182494_csxn1jd0dz.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211183759-s_2475076_1_1-pro-11182494-_wevmu2.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-4391795-y-11182528_0zilcmtanz.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211184050-s_2475076_1_1-pro-11182528-_llgy8j.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-4391795-y-11182535_tpjh5e7x6c.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211184229-s_2475076_1_1-pro-11182535-_kdxjjc.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-4391795-y-11182565_ahgaxvwqcp.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211184547-s_2475076_1_1-pro-11182565-_e1wxsv.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-4391795-y-11182925_h14miywjql.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211192001-s_2475076_1_1-pro-11182925-_tlx8qi.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-4391795-y-11182942_67fbhqm9wu.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211192105-s_2475076_1_1-pro-11182942-_iyuzzs.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-3607487-y-11183051_rtxikioxwk.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211192927-s_2475076_1_1-pro-11183051-_0j5xon.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-4391795-y-11183094_3qw5g5rwvd.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211193224-s_2475076_1_1-pro-11183094-_u243c0.jpg"
+            }
+          ]
+        },
+        {
+          "球员": "何志昆",
+          "userId": 3607616,
+          "得分": 12,
+          "篮板": 9,
+          "助攻": 4,
+          "抢断": 4,
+          "盖帽": 1,
+          "失误": 5,
+          "犯规": 2,
+          "效率": 17,
+          "avatarUrl": "https://www.woaoo.net/upload/__qiniu_transfer__/e8dbf1c3b524c6b6ecfbc4d2ff0ab2bd",
+          "首发": false,
+          "team": "魔紫仙境1211",
+          "highlightUrl": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2475076_1_1-pro-reel-1920x1080-20261211202730152-2475076-USER-u3607616-4433030.mp4",
+          "highlightCover": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211181452-s_2475076_1_1-pro-11182293-_kdw3f4.jpg",
+          "highlightName": "何志昆个人集锦",
+          "highlightCount": 14,
+          "clips": [
+            {
+              "name": "何志昆个人集锦",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2475076_1_1-pro-reel-1920x1080-20261211202730152-2475076-USER-u3607616-4433030.mp4",
+              "duration": 156.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211181452-s_2475076_1_1-pro-11182293-_kdw3f4.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-260479-y3-11182293_vw6ax0n2qi.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211181452-s_2475076_1_1-pro-11182293-_kdw3f4.jpg"
+            },
+            {
+              "name": "3分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-3607616-y3-11182380_kt49qkglit.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211182355-s_2475076_1_1-pro-11182380-_gchsya.jpg"
+            },
+            {
+              "name": "抢断",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-3607616-s-11182385_i2tx05qtug.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_s-20261211182412-s_2475076_1_1-pro-11182385-_awwjuu.jpg"
+            },
+            {
+              "name": "3分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-3607616-y3-11182422_7yt9v2qtrf.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211182839-s_2475076_1_1-pro-11182422-_qcl80s.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-260479-y-11182450_ukvoajf9yf.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211183140-s_2475076_1_1-pro-11182450-_kyekah.jpg"
+            },
+            {
+              "name": "3分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-3607616-y3-11182796_w15un8a9mg.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211190915-s_2475076_1_1-pro-11182796-_ycn8a8.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-7581160-y-11182838_ymcf1skdm3.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211191236-s_2475076_1_1-pro-11182838-_o9fkvc.jpg"
+            },
+            {
+              "name": "抢断",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-3607616-s-11182855_156vxx5tlk.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_s-20261211191339-s_2475076_1_1-pro-11182855-_ppt2nx.jpg"
+            },
+            {
+              "name": "3分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-3607616-y3-11182871_61x6h0o01e.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211191451-s_2475076_1_1-pro-11182871-_rvlzrr.jpg"
+            },
+            {
+              "name": "抢断",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-3607616-s-11182902_dv98o9msyv.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_s-20261211191824-s_2475076_1_1-pro-11182902-_ydwtrr.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-4391795-y-11182925_h14miywjql.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211192001-s_2475076_1_1-pro-11182925-_tlx8qi.jpg"
+            },
+            {
+              "name": "抢断",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-3607616-s-11182954_b8w3il9m9y.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_s-20261211192226-s_2475076_1_1-pro-11182954-_zxuzzj.jpg"
+            },
+            {
+              "name": "盖帽",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-3607616-b-11182978_5xrbfr8bxt.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_b-20261211192406-s_2475076_1_1-pro-11182978-_k7fahz.jpg"
+            }
+          ]
+        },
+        {
+          "球员": "邱烨林",
+          "userId": 7581160,
+          "得分": 8,
+          "篮板": 7,
+          "助攻": 2,
+          "抢断": 3,
+          "盖帽": 1,
+          "失误": 1,
+          "犯规": 1,
+          "效率": 11,
+          "avatarUrl": "https://www.woaoo.net/upload/__qiniu_transfer__/19d499c998d608347e5b8bb5bf3134dc",
+          "首发": false,
+          "team": "魔紫仙境1211",
+          "highlightUrl": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2475076_1_1-pro-reel-1920x1080-20261211202739146-2475076-USER-u7581160-4433032.mp4",
+          "highlightCover": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_s-20261211182402-s_2475076_1_1-pro-11182382-_2sojlk.jpg",
+          "highlightName": "邱烨林个人集锦",
+          "highlightCount": 11,
+          "clips": [
+            {
+              "name": "邱烨林个人集锦",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2475076_1_1-pro-reel-1920x1080-20261211202739146-2475076-USER-u7581160-4433032.mp4",
+              "duration": 111.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_s-20261211182402-s_2475076_1_1-pro-11182382-_2sojlk.jpg"
+            },
+            {
+              "name": "抢断",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-7581160-s-11182382_5fdnqshy5c.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_s-20261211182402-s_2475076_1_1-pro-11182382-_2sojlk.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-7581160-y-11182389_rewxqon2k4.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211182445-s_2475076_1_1-pro-11182389-_0nes4n.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-12396247-y3-11182405_fy0vigygoo.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211182629-s_2475076_1_1-pro-11182405-_08lwq4.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-3607616-y3-11182422_7yt9v2qtrf.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211182839-s_2475076_1_1-pro-11182422-_qcl80s.jpg"
+            },
+            {
+              "name": "抢断",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-7581160-s-11182445_0s1qcesxsf.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_s-20261211183113-s_2475076_1_1-pro-11182445-_yl76uo.jpg"
+            },
+            {
+              "name": "盖帽",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-7581160-b-11182731_fokw83z8ae.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_b-20261211190249-s_2475076_1_1-pro-11182731-_ttzrof.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-7581160-y-11182831_nz3pgxqb8q.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211191158-s_2475076_1_1-pro-11182831-_vbn1cl.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-7581160-y-11182838_ymcf1skdm3.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211191236-s_2475076_1_1-pro-11182838-_o9fkvc.jpg"
+            },
+            {
+              "name": "抢断",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-7581160-s-11182877_fcxtp5w3lq.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_s-20261211191514-s_2475076_1_1-pro-11182877-_01xera.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-7581160-y-11182879_qbpwmxprg3.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211191517-s_2475076_1_1-pro-11182879-_emm2yc.jpg"
+            }
+          ]
+        },
+        {
+          "球员": "连志辉",
+          "userId": 3607487,
+          "得分": 6,
+          "篮板": 14,
+          "助攻": 1,
+          "抢断": 1,
+          "盖帽": 0,
+          "失误": 0,
+          "犯规": 0,
+          "效率": 14,
+          "avatarUrl": "https://www.woaoo.net/upload/__qiniu_transfer__/sns/user/20210115d5b01037f8d74e8da2781b0d5b9b493d.JPEG",
+          "首发": false,
+          "team": "魔紫仙境1211",
+          "highlightUrl": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2475076_1_1-pro-reel-1920x1080-20261211202439793-2475076-USER-u3607487-4433023.mp4",
+          "highlightCover": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211181641-s_2475076_1_1-pro-11182310-_cgtww8.jpg",
+          "highlightName": "连志辉个人集锦",
+          "highlightCount": 6,
+          "clips": [
+            {
+              "name": "连志辉个人集锦",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2475076_1_1-pro-reel-1920x1080-20261211202439793-2475076-USER-u3607487-4433023.mp4",
+              "duration": 60.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211181641-s_2475076_1_1-pro-11182310-_cgtww8.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-260479-y-11182310_hmlojk8h6l.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211181641-s_2475076_1_1-pro-11182310-_cgtww8.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-3607487-y-11182895_79rjzxwtyq.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211191735-s_2475076_1_1-pro-11182895-_r3yxhq.jpg"
+            },
+            {
+              "name": "抢断",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-3607487-s-11182921_gimkqwlcpn.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_s-20261211191943-s_2475076_1_1-pro-11182921-_ppatmo.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-3607487-y-11183005_dggb0lmc4r.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211192600-s_2475076_1_1-pro-11183005-_zhq3re.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-3607487-y-11183051_rtxikioxwk.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211192927-s_2475076_1_1-pro-11183051-_0j5xon.jpg"
+            }
+          ]
+        },
+        {
+          "球员": "陆正春",
+          "userId": 4956274,
+          "得分": 4,
+          "篮板": 15,
+          "助攻": 3,
+          "抢断": 3,
+          "盖帽": 4,
+          "失误": 0,
+          "犯规": 4,
+          "效率": 24,
+          "avatarUrl": "https://www.woaoo.net/upload/__qiniu_transfer__/27f5da879ea4293a792da82754a59f1c",
+          "首发": false,
+          "team": "魔紫仙境1211",
+          "highlightUrl": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2475076_1_1-pro-reel-1920x1080-20261211202923310-2475076-USER-u4956274-4433031.mp4",
+          "highlightCover": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211184229-s_2475076_1_1-pro-11182535-_kdxjjc.jpg",
+          "highlightName": "陆正春个人集锦",
+          "highlightCount": 13,
+          "clips": [
+            {
+              "name": "陆正春个人集锦",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/reels/s_2475076_1_1-pro-reel-1920x1080-20261211202923310-2475076-USER-u4956274-4433031.mp4",
+              "duration": 144.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211184229-s_2475076_1_1-pro-11182535-_kdxjjc.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-4391795-y-11182535_tpjh5e7x6c.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211184229-s_2475076_1_1-pro-11182535-_kdxjjc.jpg"
+            },
+            {
+              "name": "抢断",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-4956274-s-11182548_kfht7anvsi.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_s-20261211184403-s_2475076_1_1-pro-11182548-_oveine.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-2319625-y-11182555_a8p8kijdom.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211184422-s_2475076_1_1-pro-11182555-_kyuq54.jpg"
+            },
+            {
+              "name": "盖帽",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-4956274-b-11182604_wiby4ry62j.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_b-20261211184947-s_2475076_1_1-pro-11182604-_4rw2dg.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-2319625-y-11182627_swozpvkgot.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211185223-s_2475076_1_1-pro-11182627-_y6zw73.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-4956274-y-11182655_572lshv5hk.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211185521-s_2475076_1_1-pro-11182655-_ngkxp8.jpg"
+            },
+            {
+              "name": "2分命中",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-4956274-y-11182672_3270yeijsk.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211185718-s_2475076_1_1-pro-11182672-_wi1udf.jpg"
+            },
+            {
+              "name": "盖帽",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-4956274-b-11182844_c1ehdydlbu.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_b-20261211191253-s_2475076_1_1-pro-11182844-_85dypc.jpg"
+            },
+            {
+              "name": "盖帽",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-4956274-b-11183144_es8nl5ehes.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_b-20261211193519-s_2475076_1_1-pro-11183144-_q2so85.jpg"
+            },
+            {
+              "name": "盖帽",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-4956274-b-11183197_1wcdgrbmu9.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_b-20261211193915-s_2475076_1_1-pro-11183197-_kvmn1x.jpg"
+            },
+            {
+              "name": "抢断",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-4956274-s-11183431_dqcirmkrjh.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_s-20261211195043-s_2475076_1_1-pro-11183431-_jmauxp.jpg"
+            },
+            {
+              "name": "抢断",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-4956274-s-11183515_hifasgxmgd.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_s-20261211195516-s_2475076_1_1-pro-11183515-_jbtl8h.jpg"
+            }
+          ]
+        },
+        {
+          "球员": "黄海清",
+          "userId": 8924375,
+          "得分": 0,
+          "篮板": 3,
+          "助攻": 2,
+          "抢断": 0,
+          "盖帽": 0,
+          "失误": 0,
+          "犯规": 1,
+          "效率": 2,
+          "avatarUrl": "https://www.woaoo.net/upload/__qiniu_transfer__/0f05f3df70cb45b685ec73abb1a9822d",
+          "首发": false,
+          "team": "魔紫仙境1211",
+          "highlightUrl": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-2319625-y3-11182505_8j1yi1da6u.mp4",
+          "highlightCover": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211183852-s_2475076_1_1-pro-11182505-_ywrj7f.jpg",
+          "highlightName": "助攻",
+          "highlightCount": 2,
+          "clips": [
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-2319625-y3-11182505_8j1yi1da6u.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y3-20261211183852-s_2475076_1_1-pro-11182505-_ywrj7f.jpg"
+            },
+            {
+              "name": "助攻",
+              "url": "https://highlight-video.woaoocdn.com/bam8ug6nyolc0ab/highlights/2475076-1356755-3607487-y-11182895_79rjzxwtyq.mp4",
+              "duration": 12.0,
+              "coverUrl": "https://live-clip-cover-1317148588.cos.ap-chengdu.myqcloud.com/covers/woaoClipper_y-20261211191735-s_2475076_1_1-pro-11182895-_r3yxhq.jpg"
+            }
+          ]
+        }
+      ],
+      "ourTeamStats": {
+        "得分": 116,
+        "两分命中率": 39.2,
+        "三分命中率": 28.6,
+        "篮板": 99,
+        "前板": 25,
+        "后板": 74,
+        "助攻": 28,
+        "抢断": 3,
+        "盖帽": 6,
+        "失误": 27,
+        "犯规": 12,
+        "罚球": "0/3",
+        "罚球命中率": 0.0
+      },
+      "oppTeamStats": {
+        "得分": 131,
+        "两分命中率": 36.5,
+        "三分命中率": 32.5,
+        "篮板": 84,
+        "前板": 25,
+        "后板": 59,
+        "助攻": 27,
+        "抢断": 19,
+        "盖帽": 6,
+        "失误": 11,
+        "犯规": 17,
+        "罚球": "0/3",
+        "罚球命中率": 0.0
+      },
+      "playbackUrl": null,
+      "highlightUrl": null,
+      "coverUrl": null,
+      "partName": null
     }
   ],
   "topPlayers": [
     {
       "球员": "吴金潮",
-      "得分": 454,
-      "篮板": 153,
-      "助攻": 67,
-      "抢断": 17
+      "得分": 479,
+      "篮板": 180,
+      "助攻": 69,
+      "抢断": 15
     },
     {
       "球员": "赖鹏舟",
-      "得分": 426,
-      "篮板": 187,
-      "助攻": 108,
-      "抢断": 22
+      "得分": 401,
+      "篮板": 177,
+      "助攻": 101,
+      "抢断": 20
     },
     {
       "球员": "黄琪彭",
-      "得分": 251,
-      "篮板": 59,
+      "得分": 225,
+      "篮板": 52,
       "助攻": 35,
-      "抢断": 17
+      "抢断": 14
     },
     {
       "球员": "陈渊源",
@@ -51119,10 +51200,17 @@
     },
     {
       "球员": "张加洪",
-      "得分": 142,
-      "篮板": 68,
-      "助攻": 17,
+      "得分": 158,
+      "篮板": 74,
+      "助攻": 19,
       "抢断": 14
+    },
+    {
+      "球员": "郑民",
+      "得分": 135,
+      "篮板": 68,
+      "助攻": 18,
+      "抢断": 5
     },
     {
       "球员": "廖宗贤",
@@ -51130,13 +51218,6 @@
       "篮板": 128,
       "助攻": 41,
       "抢断": 10
-    },
-    {
-      "球员": "郑民",
-      "得分": 129,
-      "篮板": 62,
-      "助攻": 18,
-      "抢断": 5
     },
     {
       "球员": "戴勍炜",
@@ -51147,10 +51228,10 @@
     }
   ],
   "gameCount": 30,
-  "wins": 12,
-  "losses": 18,
+  "wins": 11,
+  "losses": 19,
   "teamName": "中铁元湾篮球队",
-  "updatedAt": "2026-12-10 22:16",
+  "updatedAt": "2026-12-11 17:57",
   "perspectiveTeams": [
     {
       "label": "中铁元湾",
@@ -51187,7 +51268,7 @@
   },
   "share": {
     "title": "中铁元湾篮球队 · 数据看板",
-    "description": "近30场 12胜18负 · 胜率40% · 比分走势、回放与球员数据",
+    "description": "近30场 11胜19负 · 胜率37% · 比分走势、回放与球员数据",
     "image": "https://jankinlee2001.github.io/zhongtie-yuanwan-stats/assets/share.jpg",
     "url": "https://jankinlee2001.github.io/zhongtie-yuanwan-stats/"
   }
